@@ -9,6 +9,41 @@ Some colour and sound exercises teach building blocks used by the later automati
 tasks. Reference implementations and checks were completed with Codex assistance;
 the separate workbook is for rebuilding them independently.
 
+## Why I created this project: learning to work alongside AI
+
+I created this project to learn Python automation and to understand how to work
+alongside AI. Part of the challenge for me is learning how to find my way through
+a more complex set of programming code: how the files connect, how functions work
+together, and how commands turn that code into something I can run, see working,
+and use to automate tasks.
+
+Working with Codex is part of that learning process. I want to practise explaining
+my ideas, asking questions, making decisions about the code, and checking the
+results. Seeing a working example helps me understand what is possible, but I also
+want to understand why it works and build the confidence to carry out the same
+tasks independently.
+
+This project is also a way for me to learn how to:
+
+- Read and understand a project with several connected scripts, rather than only
+  working with one small piece of code at a time.
+- Learn the commands needed to run scripts, install dependencies, carry out tests,
+  and manage the project with Git and GitHub.
+- Test behaviour: what the code should do, what happens with different inputs,
+  and how it responds when something goes wrong.
+- Understand the code's boundaries, including which files it changes, what it
+  should leave alone, and which features need checking on my own computer.
+- Set clear boundaries between my role and Codex's role: what I ask AI to help
+  with, what I need to question and verify, and what I need to practise myself.
+- Develop my AI-native skills by learning to work thoughtfully alongside AI
+  while continuing to develop my own programming knowledge and judgement.
+
+The completed scripts are reference examples built with Codex assistance. The
+separate practice workbook gives me a way to step away from those examples,
+attempt all 20 exercises myself, and check what I can explain and do independently.
+This is an ongoing learning journey: creating the project, collaborating with AI,
+testing its behaviour, and learning from the results are all part of the challenge.
+
 ## Quick start on Windows
 
 Use Python 3.12 or newer. Open PowerShell in the project folder:
